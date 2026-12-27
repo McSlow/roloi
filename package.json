@@ -1,6 +1,6 @@
 {
   "name": "roloi",
-  "version": "1.1.2",
+  "version": "1.1.3",
   "description": "Flip-clock style clock, timer and stopwatch",
   "author": "Michael Rommel <rommel@layer-7.net>",
   "type": "module",
